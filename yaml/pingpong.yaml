@@ -1,0 +1,7 @@
+
+train: "C:/Users/User/PycharmProjects/Yolov9/datasets/pingpongimg/train/images"
+val: "C:/Users/User/PycharmProjects/Yolov9/datasets/pingpongimg/valid/images"
+
+#class names
+nc: 2 # class的數量
+names: ['pingpongball', 'people'] # 0 = pingpongball, 1 = people
